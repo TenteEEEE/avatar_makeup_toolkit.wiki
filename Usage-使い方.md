@@ -36,9 +36,16 @@ jsonは開発者にはよく使われている形式のファイルですが、�
   "transparent": false,
   "texture_type":"face",
   "index":1,
+  
+  ":":"Index overwrite. default is 0",
+  "cheek":0,
+  "eye_brow":0,
+  "eye_line":0,
+  "eye_shadow":0,
+  "lip":0,
 
   ":":"When you set \"all\":true, index is ignored",
-  "all":false,
-  "directory":"./quiche"
+  "all":true,
+  "directory":"default"
 }
 ```
