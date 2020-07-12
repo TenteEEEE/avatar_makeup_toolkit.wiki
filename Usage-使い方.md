@@ -16,7 +16,7 @@
 例: `python patch.py -m quiche -o patched.png`
 * -d: -a時に出力されるディレクトリを指定。  
 例: `python patch.py -m quiche -a -d linz`
-* -i: お化粧セットの番号指定。指定しなければ最新のものが適用される。
+* -i: お化粧セットの番号指定。指定しなければ最新のものが適用される。  
 例: `python patch.py -m quiche -i 1`
 * -t: 透過PNGで作成。 配布するときに便利なオプション。  
 例: `python patch.py -m quiche -t`
@@ -37,7 +37,7 @@ jsonは開発者にはよく使われている形式のファイルですが、�
   "texture_type":"face",
   "index":1,
   
-  ":":"Index overwrite. default is 0",
+  ":":"Index overwrite. default is 0. -1 can disable patching",
   "cheek":0,
   "eye_brow":0,
   "eye_line":0,
@@ -45,7 +45,7 @@ jsonは開発者にはよく使われている形式のファイルですが、�
   "lip":0,
 
   ":":"When you set \"all\":true, index is ignored",
-  "all":true,
+  "all":false,
   "directory":"default"
 }
 ```
