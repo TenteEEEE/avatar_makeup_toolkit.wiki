@@ -58,8 +58,8 @@ loader('cheek')
 Very simple, right?
 
 ## Patcher
-Patcher consists of Converter and Loader objects. Normally, we just define normalized position.  
-Do not worry. Patcher class calculates the normalized position automatically when you set collect texture size(basesize).
+Patcher consists of Converter and Loader objects. Normally, we just define a normalized position.  
+Do not worry. Patcher class calculates the normalized position automatically when you set correct texture size(basesize).
 ```python
 patcher(loader('cheek'), img_converter(), [150, 1100], basesize=basesize) # Quiche's body texture size is 2048px, so basesize is 2048
 ```
